@@ -1,0 +1,20 @@
+Distributed Systems Playground / Simulator
+MVP Design Spec
+1. Product Goal
+
+Help people see how distributed systems behave instead of only reading about them.
+
+The MVP should let a user:
+
+create a small cluster
+send requests through it
+introduce failures
+watch state change over time
+understand why the system behaved that way
+
+The product is not “a real distributed system framework.”
+It is an interactive teaching and experimentation tool.
+
+2. Core User Promise
+
+“I can visually simulate replication, leader election, partitions, retries, and failures, and actually understand what is happening.”
