@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --surface: #f6efe5;
+  --panel: rgba(255, 251, 246, 0.76);
+  --ink-strong: #201c18;
+  --ink-muted: #6e645a;
+  --ink-faint: #988c80;
+  --line-soft: rgba(59, 45, 29, 0.12);
+  --accent: #0f766e;
+  --accent-strong: #115e59;
+  --danger: #b91c1c;
+  --success: #15803d;
+  --shadow-card: 0 20px 60px rgba(53, 36, 12, 0.09);
+}
+
+@theme inline {
+  --color-background: var(--surface);
+  --color-foreground: var(--ink-strong);
+  --font-sans: "Avenir Next", "Segoe UI", "Helvetica Neue", sans-serif;
+  --font-mono: "SFMono-Regular", "Menlo", "Monaco", "Liberation Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background:
+    radial-gradient(circle at top left, rgba(15, 118, 110, 0.16), transparent 28%),
+    radial-gradient(circle at top right, rgba(217, 119, 6, 0.18), transparent 24%),
+    linear-gradient(180deg, #fbf7f0 0%, var(--surface) 100%);
+}
+
+body {
+  min-height: 100vh;
+  color: var(--ink-strong);
+  background: transparent;
+  font-family: "Avenir Next", "Segoe UI", "Helvetica Neue", sans-serif;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: rgba(15, 118, 110, 0.22);
+}
